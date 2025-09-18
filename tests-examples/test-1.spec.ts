@@ -1,0 +1,52 @@
+import { test, expect } from '@playwright/test';
+
+test('test', async ({ page }) => {
+  await page.goto('https://apply.mykaleidoscope.com/program/sdet-test-scholarship');
+  await page.getByRole('button', { name: 'Log In to Apply' }).click();
+  await page.getByRole('textbox', { name: 'Email Address' }).click();
+  // await page.getByRole('textbox', { name: 'Email Address' }).click();
+  await page.getByRole('textbox', { name: 'Email Address' }).fill('kanch45676545867877965an@gamil.com');
+  await page.getByRole('button', { name: 'Next' }).click();
+   await page.getByRole('textbox', { name: 'First Name' }).click();
+  await page.getByRole('textbox', { name: 'First Name' }).fill('Kanch870an');
+  await page.getByRole('textbox', { name: 'Last Name' }).click();
+  await page.getByRole('textbox', { name: 'Last Name' }).fill('Mahur');
+  await page.getByRole('textbox', { name: '1 (702) 123-' }).click();
+  await page.getByRole('textbox', { name: '1 (702) 123-' }).fill('+1 (665) 738-39234');
+  await page.getByRole('textbox', { name: 'Create a Password' }).click();
+  // await page.getByRole('textbox', { name: 'Create a Password' }).fill('Kanc9han1273');
+  // await page.getByRole('textbox', { name: 'Create a Password' }).click();
+  await page.getByRole('textbox', { name: 'Create a Password' }).fill('Kanchan1899293@');
+  await page.getByRole('checkbox', { name: 'I confirm that I am at least' }).check();
+  await page.getByRole('button', { name: 'Submit' }).click();
+  // await page.getByRole('textbox', { name: 'Create a Password' }).click();
+  // await page.getByRole('textbox', { name: 'Create a Password' }).fill('Mahur@1238');
+  // await page.getByRole('button', { name: 'Submit' }).click();
+  await page.goto('https://apply.mykaleidoscope.com/program/a0DTP00000H3PUy2AN/application/start');
+  await page.getByRole('textbox', { name: 'Street Address', exact: true }).click();
+  await page.getByRole('textbox', { name: 'Street Address', exact: true }).fill('cfxuudryz ghcxtk  fgcy');
+  await page.getByRole('textbox', { name: 'Additional Street Address' }).click();
+  await page.getByRole('textbox', { name: 'Additional Street Address' }).fill('gutcyhbgvirxtnv');
+  await page.getByRole('textbox', { name: 'State (Full)' }).click();
+  await page.getByRole('option', { name: 'California' }).click();
+  await page.getByRole('textbox', { name: 'City' }).click();
+  await page.getByRole('textbox', { name: 'City' }).fill('B');
+  await page.getByRole('textbox', { name: 'City' }).click({
+    modifiers: ['Shift']
+  });
+  await page.getByRole('textbox', { name: 'City' }).fill('Bulandsh8ahr');
+  await page.getByRole('textbox', { name: 'Zip Code' }).click();
+  await page.getByRole('textbox', { name: 'Zip Code' }).fill('84339234');
+  await page.goto('https://apply.mykaleidoscope.com/program/a0DTP00000H3PUy2AN/application/start');
+  await page.getByRole('textbox', { name: 'Country' }).click();
+  await page.getByRole('option', { name: 'India' }).click();
+  await page.getByRole('textbox', { name: 'Country' }).press('ArrowDown');
+  await page.getByRole('textbox', { name: 'Country' }).press('ArrowDown');
+  await page.getByRole('textbox', { name: 'Country' }).click();
+  await page.getByRole('textbox', { name: 'Country' }).press('ArrowDown');
+  await page.getByRole('textbox', { name: 'Country' }).press('PageDown');
+  await page.getByRole('textbox', { name: 'Country' }).press('PageDown');
+  await page.getByRole('option', { name: 'India' }).click();
+  await page.getByRole('textbox', { name: 'Country' }).press('Enter');
+  await page.getByRole('textbox', { name: 'Country' }).press('Enter');
+});
